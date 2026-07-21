@@ -45,15 +45,17 @@ education:
 
 
 experience:
+- name: JD.com’s TGT Internship Program
+  logo: /assets/images/badges/JD.jpg
+  position: Research Intern on LLMs and Agents
+  date: Jul. 2026 - present
+
 - name: Peking Union Medical College Hospital
   logo: /assets/images/badges/Xiehe.png
   position: Research Intern on Rare Disease MDT
   date: Jul. 2024 - Aug. 2024
 
-- name: JD.com’s TGT Internship Program
-  logo: /assets/images/badges/JD.jpg
-  position: Research Intern on LLMs and Agents
-  date: Jul. 2026 - present
+
 
 # experience:
 # - name: Peking University
