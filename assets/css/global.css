@@ -91,6 +91,10 @@ div.lazy {
     background-color: #9e628b;
 }
 
+.equal-contribution {
+    background-color: #f5e6b8;
+}
+
 .email-text {
     font-family: Source Code Pro, monospace;
 }
