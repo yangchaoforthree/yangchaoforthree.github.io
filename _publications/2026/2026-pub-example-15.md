@@ -1,7 +1,7 @@
 ---
 title:          "Allocating Scarce Expert Attention: Sequential Information Acquisition with an AI Prior"
 date:           2026-12-02 00:02:00 +0800
-selected:       false
+selected:       true
 pub:            "The Annual AAAI Conference on Artificial Intelligence (AAAI)"
 pub_last:       ' <span class="badge badge-pill badge-publication badge-success">Oral</span>'
 pub_date:       "2027"
