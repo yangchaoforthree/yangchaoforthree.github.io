@@ -3,7 +3,7 @@ title:          "Allocating Scarce Expert Attention: Sequential Information Acqu
 date:           2026-12-02 00:02:00 +0800
 selected:       true
 pub:            "The Annual AAAI Conference on Artificial Intelligence (AAAI)"
-pub_last:       ' <span class="badge badge-pill badge-publication badge-success">Oral</span>'
+pub_last:       ' <span class="badge badge-pill badge-publication badge-oral">Oral</span>'
 pub_date:       "2027"
 # semantic_scholar_id: 11ac0b5634a282f1a0da204b98e7473d8b480dfb  # use this to retrieve citation count
 abstract: >-

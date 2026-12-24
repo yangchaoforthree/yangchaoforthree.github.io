@@ -3,7 +3,7 @@ title:          "Who Should Be Consulted? Targeted Expert Selection for Rare Dis
 date:           2025-01-24 00:01:00 +0800
 selected:       false
 pub:            "ICML Workshop (CFAgentic)"
-pub_last:       ' <span class="badge badge-pill badge-publication badge-success">Oral</span>'
+pub_last:       ' <span class="badge badge-pill badge-publication badge-oral">Oral</span>'
 pub_date:       "2025"
 # semantic_scholar_id: 11ac0b5634a282f1a0da204b98e7473d8b480dfb  # use this to retrieve citation count
 abstract: >-

@@ -86,6 +86,11 @@ div.lazy {
     font-size: 100%;
 }
 
+.badge-oral {
+    color: #fff;
+    background-color: #750f6d;
+}
+
 .email-text {
     font-family: Source Code Pro, monospace;
 }
