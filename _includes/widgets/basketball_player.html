@@ -1,39 +1,32 @@
 <div class="basketball-scene" data-basketball-scene>
     <svg class="basketball-court" viewBox="0 0 340 250" role="img" aria-labelledby="basketball-title basketball-description">
         <title id="basketball-title">Chao, number 33, shooting a three-pointer</title>
-        <desc id="basketball-description">A cartoon player with tousled black hair, a blue and white number 33 jersey over a black compression shirt, and a black wristband jumps and sinks a three-point shot.</desc>
+        <desc id="basketball-description">A smiling, lanky pencil-drawn player with tousled black hair, a blue and white number 33 jersey over a black compression shirt, and a black wristband shoots a three-pointer on a matching hand-sketched court.</desc>
         <defs>
-            <radialGradient id="basketball-glow">
-                <stop offset="0" stop-color="#f5eef8"/>
-                <stop offset="1" stop-color="#fff" stop-opacity="0"/>
-            </radialGradient>
+            <filter id="basketball-pencil" x="-15%" y="-15%" width="130%" height="130%">
+                <feTurbulence type="fractalNoise" baseFrequency=".24" numOctaves="2" seed="7" result="grain"/>
+                <feDisplacementMap in="SourceGraphic" in2="grain" scale=".65" xChannelSelector="R" yChannelSelector="G"/>
+            </filter>
+            <clipPath id="basketball-net-front"><rect x="230" y="92" width="48" height="35"/></clipPath>
         </defs>
-        <ellipse cx="174" cy="145" rx="155" ry="104" fill="url(#basketball-glow)"/>
-        <g fill="none" stroke-linecap="round">
-            <path d="M28 225H313" stroke="#e9e3ec" stroke-width="2"/>
-            <path d="M148 224Q172 191 147 171" stroke="#e7d6b0" stroke-width="2"/>
-            <path d="M285 224H313M286 221V126" stroke="#e0d8e4" stroke-width="4"/>
-            <rect x="278" y="66" width="35" height="47" rx="5" fill="#faf8fc" stroke="#d9c9df" stroke-width="3"/>
-            <path d="M279 87H297V104H279" stroke="#bb9dc7" stroke-width="2"/>
-        </g>
-        <g class="basketball-net" fill="none" stroke="#c4b5ce" stroke-width="1.5" stroke-linejoin="round">
-            <path d="M253 109L259 129H273L280 109M258 110L270 129M266 110L276 121M275 110L261 129M280 112L256 121M254 113L276 124"/>
-        </g>
-        <ellipse cx="267" cy="108" rx="15" ry="3" fill="none" stroke="#b56e83" stroke-width="3"/>
-        <ellipse class="basketball-shadow" cx="91" cy="224" rx="29" ry="4" fill="#d9ccdf" opacity=".45"/>
+        <image href="{{ '/assets/images/illustrations/basketball-court-handdrawn-v3.png' | relative_url }}" x="0" y="0" width="340" height="250"/>
+        <ellipse class="basketball-shadow" cx="100" cy="224" rx="23" ry="3" fill="#a79b88" opacity=".2"/>
         <foreignObject x="0" y="32" width="200" height="200">
             <div xmlns="http://www.w3.org/1999/xhtml" class="basketball-player-sprite"></div>
         </foreignObject>
         <g class="basketball-ball">
-            <g class="basketball-spin" fill="#e8a15c" stroke="#825031" stroke-width="1.2">
-                <circle r="9"/>
-                <path d="M-9 0H9M0-9V9M-6-6Q3 0-6 6M6-6Q-3 0 6 6" fill="none"/>
-                <path d="M-5-5Q-3-7 0-7" fill="none" stroke="#ffcd8d" stroke-width="1.6"/>
+            <g class="basketball-spin" fill="#dca16b" stroke="#736052" stroke-width="1" filter="url(#basketball-pencil)">
+                <path d="M-9 0C-9-5-5-9 0-9C5-9 9-5 9 0C9 5 5 9 0 9C-5 9-9 5-9 0Z"/>
+                <path d="M-9 0Q0 1 9 0M0-9Q1 0 0 9M-6-6Q3 0-6 6M6-6Q-3 0 6 6" fill="none"/>
+                <path d="M-5-5L-1-7M-7-2L-4-4M3 6L6 3M1 7L5 3" fill="none" stroke="#a57d58" stroke-width=".6"/>
             </g>
         </g>
-        <g class="basketball-score" fill="none" stroke="#c79c57" stroke-width="2" stroke-linecap="round">
-            <path d="M245 92L240 87M290 91L295 86M267 81V75"/>
-            <text x="267" y="57" text-anchor="middle" fill="#9e628b" stroke="none" font-size="19" font-weight="800" font-family="'Lato', sans-serif">+3</text>
+        <g class="basketball-net" clip-path="url(#basketball-net-front)">
+            <image href="{{ '/assets/images/illustrations/basketball-court-handdrawn-v3.png' | relative_url }}" x="0" y="0" width="340" height="250"/>
+        </g>
+        <g class="basketball-score" fill="none" stroke="#a8875b" stroke-width="1.4" stroke-linecap="round" filter="url(#basketball-pencil)">
+            <path d="M231 78L226 72M273 76L279 69M252 65L253 59"/>
+            <text x="252" y="44" text-anchor="middle" fill="#8c7078" stroke="none" font-size="18" font-style="italic" font-family="'Comic Sans MS', 'Kaiti SC', cursive">+3</text>
         </g>
     </svg>
     <button class="basketball-toggle" type="button" aria-label="Pause basketball animation" aria-pressed="false" data-basketball-toggle>
