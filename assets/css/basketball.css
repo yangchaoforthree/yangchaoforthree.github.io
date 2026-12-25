@@ -2,7 +2,7 @@
     position: relative;
     width: 100%;
     max-width: 300px;
-    margin: -8px auto 8px;
+    margin: 0 auto;
     --shot-duration: 5.4s;
 }
 
