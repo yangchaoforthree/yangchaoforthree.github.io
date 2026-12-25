@@ -1,73 +1,50 @@
 <div class="basketball-scene" data-basketball-scene>
     <svg class="basketball-court" viewBox="0 0 340 300" role="img" aria-labelledby="basketball-title basketball-description">
         <title id="basketball-title">Chao, number 33, shooting a three-pointer</title>
-        <desc id="basketball-description">A cheerful pencil-and-colored-pencil basketball player of average build, with tousled black hair and a blue and white number 33 jersey over a black compression shirt, shoots right-handed. The rectangular court, three-point arc, basketball, backboard, stand and net share his softly shaded, hand-drawn pencil style.</desc>
+        <desc id="basketball-description">A cheerful basketball player of average build, with tousled black hair and a blue and white number 33 jersey over a black compression shirt, shoots right-handed, using his left hand as a guide. He stands beyond the three-point arc on a rectangular court, with a tall basket clearly above him on the right. The player and court share a bold, flat-color comic style.</desc>
         <defs>
             <clipPath id="basketball-floor-clip">
                 <rect x="12" y="245" width="316" height="50"/>
             </clipPath>
-            <pattern id="basketball-pencil-hatch" width="6" height="6" patternUnits="userSpaceOnUse">
-                <path d="M-2 5L5-2M1 8L8 1" fill="none" stroke="#71675f" stroke-width=".45" opacity=".32"/>
-                <path d="M0 2L2 1.4M4 5L6 4.6" fill="none" stroke="#fff6e6" stroke-width=".7" opacity=".7"/>
-            </pattern>
-            <filter id="basketball-pencil-texture" x="-5%" y="-5%" width="110%" height="110%" color-interpolation-filters="sRGB">
-                <feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="2" seed="9" stitchTiles="stitch" result="noise"/>
-                <feColorMatrix in="noise" type="matrix" values=".4 0 0 0 .6  0 .4 0 0 .6  0 0 .4 0 .6  0 0 0 0 .45" result="grain"/>
-                <feComposite in="grain" in2="SourceGraphic" operator="in" result="masked-grain"/>
-                <feBlend in="SourceGraphic" in2="masked-grain" mode="multiply" result="pencil-fill"/>
-                <feDisplacementMap in="pencil-fill" in2="noise" scale=".7" xChannelSelector="R" yChannelSelector="G"/>
-            </filter>
         </defs>
-        <g class="basketball-sketch-court" stroke="#736b67" stroke-linejoin="round" stroke-linecap="round" filter="url(#basketball-pencil-texture)">
-            <rect class="basketball-floor" x="12" y="245" width="316" height="50" fill="#e6ceaa" stroke-width="1.3"/>
+        <g class="basketball-comic-court" stroke="#36343c" stroke-linejoin="round" stroke-linecap="round">
+            <rect class="basketball-floor" x="12" y="245" width="316" height="50" fill="#d7ad7a" stroke-width="2.5"/>
             <g clip-path="url(#basketball-floor-clip)">
-                <path d="M12 258H328V268H12ZM12 283H328V295H12Z" fill="#d4b993" fill-opacity=".5" stroke="none"/>
-                <path d="M55 245V295M100 245V295M145 245V295M190 245V295M235 245V295M280 245V295" fill="none" stroke="#b9a284" stroke-width=".55"/>
-                <rect x="258" y="250" width="57" height="40" fill="#a1aebc" stroke="#f5ebd8" stroke-width="1.3"/>
-                <rect x="12" y="245" width="316" height="50" fill="url(#basketball-pencil-hatch)" stroke="none" opacity=".85"/>
+                <path d="M12 258H328V268H12ZM12 283H328V295H12Z" fill="#c69565" stroke="none"/>
+                <path d="M55 245V295M100 245V295M145 245V295M190 245V295M235 245V295M280 245V295" fill="none" stroke="#b88c60" stroke-width=".8"/>
+                <rect x="258" y="250" width="57" height="40" fill="#668bb0" stroke="#f7edda" stroke-width="2"/>
                 <!-- Basket is on the right; the three-point arc bulges LEFT toward the shooter. -->
-                <path class="basketball-three-point-line" d="M315 250H294C211 250 145 253 145 270C145 287 211 290 294 290H315" fill="none" stroke="#faf0dc" stroke-width="2.7"/>
-                <path d="M315 250H294C211 250 145 253 145 270C145 287 211 290 294 290H315" transform="translate(.55 .45)" fill="none" stroke="#aa9a80" stroke-width=".55" opacity=".45"/>
-                <rect x="18" y="250" width="303" height="40" fill="none" stroke="#f4e7ce" stroke-width="1"/>
+                <path class="basketball-three-point-line" d="M315 250H294C211 250 145 253 145 270C145 287 211 290 294 290H315" fill="none" stroke="#fff3dc" stroke-width="3.5"/>
+                <rect x="18" y="250" width="303" height="40" fill="none" stroke="#f8e4c5" stroke-width="1.5"/>
             </g>
-            <rect x="12" y="245" width="316" height="50" transform="translate(.6 .4)" fill="none" stroke-width=".6" opacity=".5"/>
-            <path d="M292 107L303 107L303 285L292 286Z" fill="#aaa9ab" stroke-width="1.3"/>
-            <path d="M292 107L303 107L303 285L292 286Z" fill="url(#basketball-pencil-hatch)" stroke-width=".7"/>
-            <path d="M299 111V281" fill="none" stroke="#d7d3cf" stroke-width="1.2"/>
-            <path d="M285 283L308 282L317 291L279 293Z" fill="#929297" stroke-width="1.1"/>
-            <path d="M285 283L308 282L317 291L279 293Z" fill="url(#basketball-pencil-hatch)" stroke-width=".6"/>
-            <path d="M278 59L321 62L320 111L277 107Z" fill="#eee5d4" stroke-width="1.4"/>
-            <path d="M282 64L316 66L315 105L281 102Z" fill="#d5ddd9" fill-opacity=".55" stroke="none"/>
-            <path d="M278 59L321 62L320 111L277 107Z" fill="url(#basketball-pencil-hatch)" stroke="none"/>
-            <path d="M278 59L321 62L320 111L277 107Z" transform="translate(.65 .4)" fill="none" stroke-width=".65" opacity=".65"/>
-            <path d="M283 80L305 81L305 100L283 99Z" fill="none" stroke="#7a8091" stroke-width="1.2"/>
-            <path d="M283 72L290 66M283 80L300 66M293 101L315 79M307 103L315 95" fill="none" stroke="#93877b" stroke-width=".5" opacity=".6"/>
-            <path d="M278 97L285 97L285 105L278 104Z" fill="#be947d" stroke-width="1"/>
-            <ellipse class="basketball-rim" cx="260" cy="100" rx="21" ry="4" fill="#d9b69b" stroke-width="1.2"/>
-            <ellipse cx="260" cy="100" rx="21" ry="4" transform="translate(.4 -.3)" fill="none" stroke="#9b7f6d" stroke-width=".65"/>
+            <path d="M292 107L303 107L303 285L292 286Z" fill="#78899a" stroke-width="2.2"/>
+            <path d="M299 111V281" fill="none" stroke="#b2c0cc" stroke-width="2"/>
+            <path d="M285 283L308 282L317 291L279 293Z" fill="#58697c" stroke-width="2"/>
+            <path d="M278 59L321 62L320 111L277 107Z" fill="#f6f5f0" stroke-width="2.5"/>
+            <path d="M282 64L316 66L315 105L281 102Z" fill="#c5e0e4" stroke="none"/>
+            <path d="M283 80L305 81L305 100L283 99Z" fill="none" stroke="#3f687d" stroke-width="2"/>
+            <path d="M278 97L285 97L285 105L278 104Z" fill="#d4774f" stroke-width="1.5"/>
+            <ellipse class="basketball-rim" cx="260" cy="100" rx="21" ry="4" fill="#ebad87" stroke-width="2"/>
         </g>
         <ellipse class="basketball-shadow" cx="90" cy="292" rx="22" ry="3" fill="#574332" opacity=".2"/>
         <foreignObject class="basketball-player-frame" x="5" y="128" width="170" height="170">
             <div xmlns="http://www.w3.org/1999/xhtml" class="basketball-player-sprite"></div>
         </foreignObject>
         <g class="basketball-ball">
-            <g class="basketball-spin" fill="#dca26f" stroke="#776458" stroke-width=".9" filter="url(#basketball-pencil-texture)">
-                <path d="M-9 .1C-9.2-4.8-5.2-9.1-.2-9C5-9.2 9.1-5 9 0C9.2 5 5.1 9.1 0 9C-5 9.2-9.1 5-9 .1Z"/>
-                <path d="M-9 .1C-9.2-4.8-5.2-9.1-.2-9C5-9.2 9.1-5 9 0C9.2 5 5.1 9.1 0 9C-5 9.2-9.1 5-9 .1Z" fill="url(#basketball-pencil-hatch)" stroke="none"/>
-                <path d="M-8.8 .3Q0-.5 8.9 .1M.2-8.8Q-.7 0 .1 8.9M-6.2-5.8Q2.8 0-5.8 6.1M6-6Q-3.2.1 6.1 6" fill="none" stroke-width=".8"/>
-                <path d="M-5-5L-1-7M-7-2L-4-4M2 7L6 3M1 6L4 3" fill="none" stroke="#b98558" stroke-width=".5"/>
-                <path d="M-5-5Q-3-7 0-7" fill="none" stroke="#f7d7a6" stroke-width="1"/>
+            <g class="basketball-spin" fill="#f29a44" stroke="#34313a" stroke-width="1.3">
+                <circle r="9"/>
+                <path d="M-9 0H9M0-9V9M-6-6Q3 0-6 6M6-6Q-3 0 6 6" fill="none" stroke-width="1"/>
+                <path d="M-5-5Q-3-7 0-7" fill="none" stroke="#ffc77b" stroke-width="1.5"/>
             </g>
         </g>
-        <g class="basketball-net" stroke="#8a807b" stroke-width=".8" stroke-linejoin="round" filter="url(#basketball-pencil-texture)">
-            <path d="M241 102L248 127H272L279 102Z" fill="#f6efdf" fill-opacity=".5"/>
+        <g class="basketball-net" stroke="#5a5661" stroke-width="1" stroke-linejoin="round">
+            <path d="M241 102L248 127H272L279 102Z" fill="#fff" fill-opacity=".6"/>
             <path d="M246 103L267 127M254 104L275 118M263 104L274 113M274 103L252 127M266 104L245 118M257 104L244 113M244 113H276M246 120H274" fill="none"/>
-            <path d="M242 103L248.5 126.5L271.5 127.5L278.5 102.5" fill="none" stroke-width=".45" opacity=".6"/>
-            <path d="M239 100Q260 108 281 100" fill="none" stroke="#ae806a" stroke-width="1.8"/>
+            <path d="M239 100Q260 108 281 100" fill="none" stroke="#b95e3d" stroke-width="2.8"/>
         </g>
-        <g class="basketball-score" fill="none" stroke="#ad916b" stroke-width="1.4" stroke-linecap="round">
+        <g class="basketball-score" fill="none" stroke="#c78c3d" stroke-width="2" stroke-linecap="round">
             <path d="M237 83L231 76M284 81L290 74M260 71V64"/>
-            <text x="239" y="58" text-anchor="middle" fill="#937d87" stroke="none" font-size="19" font-style="italic" font-family="'Comic Sans MS', 'Kaiti SC', cursive">+3</text>
+            <text x="239" y="58" text-anchor="middle" fill="#9e628b" stroke="none" font-size="19" font-weight="800" font-family="'Lato', sans-serif">+3</text>
         </g>
     </svg>
     <button class="basketball-toggle" type="button" aria-label="Pause basketball animation" aria-pressed="false" data-basketball-toggle>
