@@ -24,8 +24,8 @@
         [4.6, 14], [4.9, 0]
     ];
     // Measured alpha bounds keep the feet steady despite sprite-cell padding.
-    var foot = [.9729, .9729, .9729, .9697, .9665, .9537, .9410, .9059,
-                .9187, .9410, .9569, .9633, .9601, .9633, .9633, .9633];
+    var foot = [.9729, .9729, .9729, .9729, .9697, .9633, .9410, .9346,
+                .9474, .9537, .9633, .9665, .9729, .9729, .9697, .9729];
 
     function clamp(value, low, high) { return Math.max(low, Math.min(high, value)); }
     function smooth(low, high, value) {
