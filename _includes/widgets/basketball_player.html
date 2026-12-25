@@ -1,33 +1,33 @@
 <div class="basketball-scene" data-basketball-scene>
-    <svg class="basketball-court" viewBox="0 0 340 250" role="img" aria-labelledby="basketball-title basketball-description">
+    <svg class="basketball-court" viewBox="0 0 340 300" role="img" aria-labelledby="basketball-title basketball-description">
         <title id="basketball-title">Chao, number 33, shooting a three-pointer</title>
-        <desc id="basketball-description">A cheerful, sturdy basketball player with tousled black hair, a blue and white number 33 jersey over a black compression shirt, and a black wristband shoots from beyond a three-point arc that curves toward him, with the basket inside the arc on the right. The player and court share a bold, flat-color comic style.</desc>
+        <desc id="basketball-description">A cheerful basketball player of average build, with tousled black hair and a blue and white number 33 jersey over a black compression shirt, shoots right-handed, using his left hand as a guide. He stands beyond the three-point arc on a rectangular court, with a tall basket clearly above him on the right. The player and court share a bold, flat-color comic style.</desc>
         <defs>
             <clipPath id="basketball-floor-clip">
-                <path d="M18 196L288 170L333 232L64 249L9 227Z"/>
+                <rect x="12" y="245" width="316" height="50"/>
             </clipPath>
         </defs>
         <g class="basketball-comic-court" stroke="#36343c" stroke-linejoin="round" stroke-linecap="round">
-            <path d="M18 196L288 170L333 232L64 249L9 227Z" fill="#d7ad7a" stroke-width="2.5"/>
+            <rect class="basketball-floor" x="12" y="245" width="316" height="50" fill="#d7ad7a" stroke-width="2.5"/>
             <g clip-path="url(#basketball-floor-clip)">
-                <path d="M4 217L316 188L322 198L12 228ZM51 242L329 219L339 232L62 254Z" fill="#c69565" stroke="none"/>
-                <path d="M62 190L109 249M114 185L162 246M167 180L215 242M220 175L267 238M269 171L315 235" fill="none" stroke="#b88c60" stroke-width=".8"/>
-                <path d="M230 185L281 180L314 225L257 229Z" fill="#668bb0" stroke="#f7edda" stroke-width="2"/>
+                <path d="M12 258H328V268H12ZM12 283H328V295H12Z" fill="#c69565" stroke="none"/>
+                <path d="M55 245V295M100 245V295M145 245V295M190 245V295M235 245V295M280 245V295" fill="none" stroke="#b88c60" stroke-width=".8"/>
+                <rect x="258" y="250" width="57" height="40" fill="#668bb0" stroke="#f7edda" stroke-width="2"/>
                 <!-- Basket is on the right; the three-point arc bulges LEFT toward the shooter. -->
-                <path class="basketball-three-point-line" d="M293 179C211 173 144 184 142 209C140 233 224 247 323 235" fill="none" stroke="#fff3dc" stroke-width="3.5"/>
-                <path d="M19 201L285 176M15 225L65 243L325 227" fill="none" stroke="#f8e4c5" stroke-width="1.5"/>
+                <path class="basketball-three-point-line" d="M315 250H294C211 250 145 253 145 270C145 287 211 290 294 290H315" fill="none" stroke="#fff3dc" stroke-width="3.5"/>
+                <rect x="18" y="250" width="303" height="40" fill="none" stroke="#f8e4c5" stroke-width="1.5"/>
             </g>
-            <path d="M292 111L303 111L303 219L292 220Z" fill="#78899a" stroke-width="2.2"/>
-            <path d="M299 115V215" fill="none" stroke="#b2c0cc" stroke-width="2"/>
-            <path d="M285 217L308 216L317 225L279 227Z" fill="#58697c" stroke-width="2"/>
-            <path d="M278 63L321 66L320 115L277 111Z" fill="#f6f5f0" stroke-width="2.5"/>
-            <path d="M282 68L316 70L315 109L281 106Z" fill="#c5e0e4" stroke="none"/>
-            <path d="M283 84L305 85L305 104L283 103Z" fill="none" stroke="#3f687d" stroke-width="2"/>
-            <path d="M278 101L285 101L285 109L278 108Z" fill="#d4774f" stroke-width="1.5"/>
-            <ellipse cx="260" cy="104" rx="21" ry="4" fill="#ebad87" stroke-width="2"/>
+            <path d="M292 73L303 73L303 285L292 286Z" fill="#78899a" stroke-width="2.2"/>
+            <path d="M299 77V281" fill="none" stroke="#b2c0cc" stroke-width="2"/>
+            <path d="M285 283L308 282L317 291L279 293Z" fill="#58697c" stroke-width="2"/>
+            <path d="M278 25L321 28L320 77L277 73Z" fill="#f6f5f0" stroke-width="2.5"/>
+            <path d="M282 30L316 32L315 71L281 68Z" fill="#c5e0e4" stroke="none"/>
+            <path d="M283 46L305 47L305 66L283 65Z" fill="none" stroke="#3f687d" stroke-width="2"/>
+            <path d="M278 63L285 63L285 71L278 70Z" fill="#d4774f" stroke-width="1.5"/>
+            <ellipse class="basketball-rim" cx="260" cy="66" rx="21" ry="4" fill="#ebad87" stroke-width="2"/>
         </g>
-        <ellipse class="basketball-shadow" cx="100" cy="224" rx="27" ry="4" fill="#574332" opacity=".2"/>
-        <foreignObject x="0" y="32" width="200" height="200">
+        <ellipse class="basketball-shadow" cx="90" cy="292" rx="22" ry="3" fill="#574332" opacity=".2"/>
+        <foreignObject class="basketball-player-frame" x="5" y="128" width="170" height="170">
             <div xmlns="http://www.w3.org/1999/xhtml" class="basketball-player-sprite"></div>
         </foreignObject>
         <g class="basketball-ball">
@@ -38,13 +38,13 @@
             </g>
         </g>
         <g class="basketball-net" stroke="#5a5661" stroke-width="1" stroke-linejoin="round">
-            <path d="M241 106L248 131H272L279 106Z" fill="#fff" fill-opacity=".6"/>
-            <path d="M246 107L267 131M254 108L275 122M263 108L274 117M274 107L252 131M266 108L245 122M257 108L244 117M244 117H276M246 124H274" fill="none"/>
-            <path d="M239 104Q260 112 281 104" fill="none" stroke="#b95e3d" stroke-width="2.8"/>
+            <path d="M241 68L248 93H272L279 68Z" fill="#fff" fill-opacity=".6"/>
+            <path d="M246 69L267 93M254 70L275 84M263 70L274 79M274 69L252 93M266 70L245 84M257 70L244 79M244 79H276M246 86H274" fill="none"/>
+            <path d="M239 66Q260 74 281 66" fill="none" stroke="#b95e3d" stroke-width="2.8"/>
         </g>
         <g class="basketball-score" fill="none" stroke="#c78c3d" stroke-width="2" stroke-linecap="round">
-            <path d="M237 87L231 80M284 85L290 78M260 75V68"/>
-            <text x="260" y="53" text-anchor="middle" fill="#9e628b" stroke="none" font-size="19" font-weight="800" font-family="'Lato', sans-serif">+3</text>
+            <path d="M237 49L231 42M284 47L290 40M260 37V30"/>
+            <text x="239" y="24" text-anchor="middle" fill="#9e628b" stroke="none" font-size="19" font-weight="800" font-family="'Lato', sans-serif">+3</text>
         </g>
     </svg>
     <button class="basketball-toggle" type="button" aria-label="Pause basketball animation" aria-pressed="false" data-basketball-toggle>
